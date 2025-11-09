@@ -1,0 +1,13 @@
+source,target,weight
+Dallas,Houston,5
+Dallas,Chicago,3
+Houston,Chicago,2
+London,Paris,6
+Paris,Berlin,4
+London,Berlin,3
+Delhi,Tokyo,5
+Tokyo,Seoul,6
+Seoul,Delhi,3
+Chicago,London,2
+Houston,Paris,1
+Dallas,Tokyo,1
